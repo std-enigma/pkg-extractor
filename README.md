@@ -105,7 +105,7 @@ See [`LICENSE`](LICENSE) for details.
 
 ## 🧑‍💻 Author
 
-Built and maintained by **[Your Name or Handle]**.  
+Built and maintained by **[std-enigma](https://github.com/std-enigma)**.  
 Feedback and contributions are welcome — open issues or PRs for improvements.
 
 ---
